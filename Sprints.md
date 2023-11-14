@@ -42,3 +42,4 @@ En la reunión de planificación declaramos el sprint backlog a partir del produ
 <img width="1080" alt="Captura de pantalla 2023-11-14 201314" src="https://github.com/victorcentellas/Biblioteca/assets/70472512/4bfefe6b-457c-42ae-9a7d-6e519f57d74f">
 
 ### Final del sprint
+<img width="1080" alt="Captura de pantalla 2023-11-14 201324" src="https://github.com/victorcentellas/Biblioteca/assets/70472512/61b6d9f1-0f55-4b83-904b-8c16f27a2954">
