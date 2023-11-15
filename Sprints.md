@@ -51,4 +51,5 @@ Seguimos detectando fallos en la base de datos con JPA.Además detectamos alguno
 
 
 ### Final del sprint
+Encontramos algun fallo en la implementación de la base de datos,en concreto,el problema estaba entre dos tablas y sus claves foraneas(ON UPDATE,ON DELETE).Seguimos trabajando en finalizar la funcionalidad de "dar alta nuevo título"
 <img width="1080" alt="Captura de pantalla 2023-11-15 104107" src="https://github.com/victorcentellas/Biblioteca/assets/70472512/4e9af84e-d685-44df-a177-3d2b696b6a57">
