@@ -6,9 +6,9 @@
 * Carlos López Muñoz
 
 ## Introducción
-En este informe, se detallarán las diversas actividades llevadas a cabo durante la creación del software destinado a la administración de títulos propios. En la ejecución de este proyecto, aplicamos los métodos, técnicas y herramientas enseñadas en clase y presentadas en los laboratorios.
+En este informe, se detallarán las diversas actividades llevadas a cabo durante la creación del software destinado a la administración de una biblioteca. En la ejecución de este proyecto, aplicamos los métodos, técnicas y herramientas enseñadas en clase y presentadas en los laboratorios.
 
-Construimos un sistema informático para la gestión de enseñanzas propias de la Universidad de Castilla-La Mancha. El proyecto tendrá una duración aproximada de 3 meses y el modelo de proceso que vamos a seguir es basado en un desarrollo incremental, ya que estará formado por diferentes iteraciones.
+Construimos un sistema informático para la gestión de una Biblioteca. El proyecto tendrá una duración aproximada de 3 meses y el modelo de proceso que vamos a seguir es basado en un desarrollo incremental, ya que estará formado por diferentes iteraciones.
 
 ## Maven
 Maven es la herramienta que hemos utilizado para desarrollar y automatizar el proyecto. Esta herramienta nos permite manejar las pruebas, el empaquetado, gestionar las dependencias del proyecto y el despliegue de la salida final. En resumen, Maven es una herramienta que nos permite la creación de la infraestructura de nuestro proyecto.
@@ -28,6 +28,6 @@ En este proyecto la metodología de desarrollo que seguimos es una metodología 
 
 Las diferentes funcionalidades del software las describimos en historias de usuario. Estas historias de usuario pasaran a formar parte del product backlog, una pila de producto donde tendremos todo el trabajo que hay que realizar. Al comienzo del desarrollo del proyecto decidimos realizar las iteraciones por parejas, ya que tenemos una empresa formada por 4 integrantes, tras una recomendación del cliente optamos por realizar las iteraciones individualmente.
 
-El progreso de un proyecto scrum se realiza en series de iteraciones o sprints, en nuestro caso los sprints tienen una duración aproximada de una semana. En la reunión de planificación del sprint conformamos el sprint backlog, un subconjunto del product backlog con las historias de usuario objetivo del sprint. Los sprints tiene como objetivo crear un prototipo operativo.
+El progreso de un proyecto scrum se realiza en series de iteraciones o sprints, en nuestro caso los sprints tienen una duración aproximada de una semana o 2 semanas. En la reunión de planificación del sprint conformamos el sprint backlog, un subconjunto del product backlog con las historias de usuario objetivo del sprint. Los sprints tiene como objetivo crear un prototipo operativo.
 
-Git hub nos permite organizar nuestro proyecto en el apartado projects. En este apartado nos creamos nuestras historias de usuario junto con el product backlog y el sprint backlog. A continuación mostramos una imágen de la planificación de un sprint, como podemos observar disponemos de diferentes columnas que nos van a servir para saber el estado de cada historia de uso (in progress, in review, ready y done).
+Git hub nos permite organizar nuestro proyecto en el apartado projects. En este apartado nos creamos nuestras historias de usuario junto con el product backlog y el sprint backlog. A continuación mostramos una imágen de la planificación de un sprint, como podemos observar disponemos de diferentes columnas que nos van a servir para saber el estado de cada historia de uso (in progress, in review y done).
