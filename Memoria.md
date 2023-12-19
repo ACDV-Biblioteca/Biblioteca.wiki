@@ -33,6 +33,8 @@ El progreso de un proyecto scrum se realiza en series de iteraciones o sprints, 
 Git hub nos permite organizar nuestro proyecto en el apartado projects. En este apartado nos creamos nuestras historias de usuario junto con el product backlog y el sprint backlog. A continuación mostramos una imágen de la planificación de un sprint, como podemos observar disponemos de diferentes columnas que nos van a servir para saber el estado de cada historia de uso (in progress, in review y done).
 
 ## Calidad
+Para realizar los analisis de calidad utilizamos SonarCloud y lo configuramos siguiendo el pdf de la práctica 3. Tras la configuración del proyecto con SonarCloud ejecutamos un análisis con maven
+
 <img width="1036" alt="image" src="https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/a4156430-20a6-4e4f-bdcc-9da32306f1cb">
 
 
