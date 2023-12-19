@@ -31,3 +31,21 @@ Las diferentes funcionalidades del software las describimos en historias de usua
 El progreso de un proyecto scrum se realiza en series de iteraciones o sprints, en nuestro caso los sprints tienen una duración aproximada de una semana o 2 semanas. En la reunión de planificación del sprint conformamos el sprint backlog, un subconjunto del product backlog con las historias de usuario objetivo del sprint. Los sprints tiene como objetivo crear un prototipo operativo.
 
 Git hub nos permite organizar nuestro proyecto en el apartado projects. En este apartado nos creamos nuestras historias de usuario junto con el product backlog y el sprint backlog. A continuación mostramos una imágen de la planificación de un sprint, como podemos observar disponemos de diferentes columnas que nos van a servir para saber el estado de cada historia de uso (in progress, in review y done).
+
+## Calidad
+
+
+
+## Testing 
+Para el apartado del testing hemos realizado las diferentes pruebas que han sido anotadas en un excel.
+[Tests-Biblioteca.xlsx](https://github.com/ACDV-Biblioteca/Biblioteca/files/13719762/Tests-Biblioteca.xlsx)
+
+## Mantenimiento
+
+El concepto de mantenibilidad de un producto software se mide en la capacidad de un producto software a ser modificado. Hay varios tipos de mantenimiento, el mantenimiento correctivo, el mantenimiento preventivo, el mantenimiento perfectivo y el mantenimiento adaptativo.
+
+Hemos llevado a cabo un plan de mantenimiento correctivo con el objetivo de minimizar los bugs producidos en el software y cumplir el Qualitygate mencionado en el apartado de calidad.
+
+Nos hemos apoyado en la herramienta SonarCloud para conocer el origen de los bugs y saber como corregirlos.
+
+
