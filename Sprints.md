@@ -53,3 +53,25 @@ Seguimos detectando fallos en la base de datos con JPA.Además detectamos alguno
 ### Final del sprint
 Encontramos algun fallo en la implementación de la base de datos,en concreto,el problema estaba entre dos tablas y sus claves foraneas(ON UPDATE,ON DELETE).Seguimos trabajando en finalizar la funcionalidad de "dar alta nuevo título"
 <img width="1080" alt="Captura de pantalla 2023-11-15 104107" src="https://github.com/victorcentellas/Biblioteca/assets/70472512/4e9af84e-d685-44df-a177-3d2b696b6a57">
+
+## Cuarto Sprint
+En el último sprint completamos las últimas funcionalidades y comenzamos con el proceso de testing y mantenimiento.
+### Previo comienzo del sprint
+
+![Captura de pantalla (8)](https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/e67007ac-ea18-4785-8de3-8b2d91053e15)
+
+
+### Comienzo del sprint
+<img width="1034" alt="image" src="https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/cfb2bd0b-b27f-4b03-8d86-f9595f0604fb">
+
+
+
+### Mitad del sprint
+<img width="1034" alt="image" src="https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/f64b0c08-5e49-4ebb-8877-18816d7c7ae7">
+
+
+
+### Final del sprint
+
+<img width="1007" alt="image" src="https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/99328129-cd8c-4368-ad06-99eafca3bee3">
+
