@@ -35,7 +35,7 @@ Git hub nos permite organizar nuestro proyecto en el apartado projects. En este 
 ## Calidad
 Para realizar los analisis de calidad utilizamos SonarCloud y lo configuramos siguiendo el pdf de la práctica 3. Tras la configuración del proyecto con SonarCloud ejecutamos un análisis con maven
 
-<img width="1036" alt="image" src="https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/a4156430-20a6-4e4f-bdcc-9da32306f1cb">
+<img width="1039" alt="image" src="https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/beff4a44-06ef-4633-beee-23ec1e69d964">
 
 
 
