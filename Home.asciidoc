@@ -5,6 +5,8 @@
 * Antonio Linuesa Albarrán
 * Carlos López Muñoz
 
+Memoria(https://github.com/ACDV-Biblioteca/Biblioteca/wiki)
+
 ## Introducción
 En este informe, se detallarán las diversas actividades llevadas a cabo durante la creación del software destinado a la administración de una biblioteca. En la ejecución de este proyecto, aplicamos los métodos, técnicas y herramientas enseñadas en clase y presentadas en los laboratorios.
 
