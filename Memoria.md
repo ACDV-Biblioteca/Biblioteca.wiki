@@ -40,7 +40,7 @@ Para realizar los analisis de calidad utilizamos SonarCloud y lo configuramos si
 
 
 ## Testing 
-Para el apartado del testing hemos realizado las diferentes pruebas que han sido anotadas en un excel.
+Para el apartado del testing hemos realizado pruebas unitarias de solo algunos métodos de los controladores, ya que no disponiamos del tiempo y la capacidad suficiente de realizar el resto, se ha realizado tanto el diseño, como la implementacion. Dicho diseño es realizado en un 
 [Tests-Biblioteca.xlsx](https://github.com/ACDV-Biblioteca/Biblioteca/files/13720071/Tests-Biblioteca.xlsx)
 
 ## Mantenimiento
