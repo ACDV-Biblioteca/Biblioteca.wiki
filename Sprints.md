@@ -58,8 +58,7 @@ Encontramos algun fallo en la implementación de la base de datos,en concreto,el
 En el último sprint completamos las últimas funcionalidades y comenzamos con el proceso de testing y mantenimiento.
 ### Previo comienzo del sprint
 
-![Captura de pantalla (8)](https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/e67007ac-ea18-4785-8de3-8b2d91053e15)
-
+![Captura de pantalla (8)](https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/81bb0774-408c-479c-a03a-831b80a89790)
 
 ### Comienzo del sprint
 <img width="1034" alt="image" src="https://github.com/ACDV-Biblioteca/Biblioteca/assets/70472512/cfb2bd0b-b27f-4b03-8d86-f9595f0604fb">
